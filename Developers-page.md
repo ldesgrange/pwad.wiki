@@ -1,7 +1,7 @@
 ## Environment
 
 * Language: Java 6.
-* IDE: whatever you like but UI is done with [NetBeans](http://netbeans.org/) (≥6.8), build is done using [maven 2](http://maven.apache.org/).
+* IDE: whatever you like but UI is done with [NetBeans](http://netbeans.org/) (≥6.8), build is done using [maven 2](http://maven.apache.org/) (maven 3 seems to work as well).
 * SCM: git (no kidding! ;-)).
 * Continuous integration: [jenkins](http://jenkins-ci.org/).
 
