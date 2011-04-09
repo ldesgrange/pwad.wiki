@@ -1,5 +1,7 @@
 [[images/pwad.png]]
 
+# Welcome to pwad! (aka Picasa Web Album Downloader)
+
 ## Download
 
 * Latest version:
