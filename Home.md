@@ -1,1 +1,1 @@
-Welcome to the pwad wiki!
+Welcome to pwad! (aka Picasa Web Album Downloader)
