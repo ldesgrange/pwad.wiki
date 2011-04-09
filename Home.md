@@ -25,4 +25,4 @@
 
 If you find some bugs, defect or have enhancements, suggestions, don't hesitate to enter a new [issue](http://github.com/ldesgrange/pwad/issues).
 
-If you are a developer, have a look at the [[Developers Page]].
+If you are a developer, have a look at the [[Developers page]].
