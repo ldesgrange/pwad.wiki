@@ -17,12 +17,12 @@
 
 **How?** by using Google's API.
 
-**When?** when I have time to hack on it ;-).
+**When?** when I have time to hack on it ;-) (it's currently for the links I got so far).
 
 **Anything else?** pwad is an open source project (under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)) written in Java.
 
 ## Feedback
 
-If you have any feedback about pwad, please [leave a comment on my blog](http://blog.desgrange.net/2010/11/01/pwad/).
+If you find some bugs, defect or have enhancements, suggestions, don't hesitate to enter a new [issue](http://github.com/ldesgrange/pwad/issues).
 
-If you are a developer, have a look at the DevelopersPage.
+If you are a developer, have a look at the [[Developers Page]].
