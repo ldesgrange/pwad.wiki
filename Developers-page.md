@@ -23,7 +23,7 @@ $ mvn install
 
 Here is the maven command executed by the continuous integration server ([have a look at it](https://ci.desgrange.net/job/pwad/)):
 ```console
-$ clean install cobertura:cobertura pmd:pmd pmd:cpd findbugs:findbugs
+$ mvn clean install cobertura:cobertura pmd:pmd pmd:cpd findbugs:findbugs
 ```
 
 The C.I. server is checking for changes every hour.
