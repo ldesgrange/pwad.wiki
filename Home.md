@@ -7,7 +7,7 @@
 * Latest version:
     * All platforms: [pwad-0.4](http://ci.desgrange.net/job/pwad/114/artifact/target/pwad-0.4-jar-with-dependencies.jar)
     * Mac OS X: [pwad-0.4](http://ci.desgrange.net/job/pwad/114/artifact/target/pwad-0.4-app.zip)
-* [All downloads](Download)
+* [All downloads](wiki/Download)
 
 ## About
 
