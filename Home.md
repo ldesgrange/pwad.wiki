@@ -17,7 +17,7 @@
 
 **How?** by using Google's API.
 
-**When?** when I have time to hack on it ;-) (it's currently for the links I got so far).
+**When?** when I have time to hack on it ;-) (it currently works for the Picasa links I got so far).
 
 **Anything else?** pwad is an open source project (under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)) written in Java.
 
